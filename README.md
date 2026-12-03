@@ -37,6 +37,8 @@ New members may join the Accord Project as an individual or as a corporate spons
 Follow the process on the Accord Project website:
 https://accordproject.org/contribute 
 
+If you contribute in ways other than code, such as legal expertise, template design, events or community support, add yourself to the [Friends of Accord Project](friendsOfAccordProject.md). Once your pull request is merged, you are also eligible to vote in TSC elections.
+
 ### Proposals
 
 Members may propose new working groups, projects, specifications using the Accord Project Proposal form [here](https://docs.google.com/forms/d/e/1FAIpQLScAmrZ3_BbFmUmKCh24K94O06uSe73WjsaSbUaQfK_m4z7wig/viewform).
@@ -60,7 +62,6 @@ The following are public channels - open to everyone - through which to engage w
 These documents are kept for the record and are no longer maintained:
 
 * [Working Groups](Working%20Groups/): notes of the Marketing Working Group, 2020
-* [Friends of Accord Project](friendsOfAccordProject.md)
 
 © 2017-2026 Accord Project. All rights reserved. 
 
