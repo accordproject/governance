@@ -1,17 +1,14 @@
 ## Description
 
-<!-- Please provide a brief summary of your changes -->
+<!-- Summarise the change and why it is needed. -->
 
+## Checklist
 
-## If you are adding your name to the "Friends of Accord Project" file, fill out the below:
+- [ ] Changes to the [Technical Charter](../accord-project-technical-charter.md) have been approved by a two-thirds vote of the entire TSC and by LF Projects (Charter, section 10), and the approval is linked here.
+- [ ] Changes to a policy in `policies/` have been approved by the TSC (Charter, section 3), and the decision is linked here.
+- [ ] Commits are signed off for the [DCO](https://developercertificate.org/) (`git commit --signoff`).
+- [ ] AI tools used, if any, are disclosed below, as the [AI Usage Policy](../policies/ai-usage.md) requires.
 
-### How do you contribute to the project?
+## AI usage
 
-<!-- Explain in what way you contribute to the Accord Project -->
-
-### Intention to Vote in Elections
-
-<!-- Confirm if you intend to vote in project elections -->
-
-- [ ] Yes, I intend to vote in Accord Project elections.
-- [ ] No, I do not intend to vote in Accord Project elections.
+<!-- Which AI tools, if any, helped write this change, and how you checked the output. -->

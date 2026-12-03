@@ -5,6 +5,18 @@ The Accord Project is the world's first and leading organization for the develop
 ### Governance Documents and Policies
 
 * [Technical Charter](accord-project-technical-charter.md)
+
+#### Project policies
+
+Adopted by the Technical Steering Committee under the Charter.
+
+* [Maintainers](policies/maintainers.md): becoming, and remaining, a maintainer of a project area
+* [AI Usage Policy](policies/ai-usage.md): using AI tools when contributing
+
+#### Linux Foundation policies
+
+These apply to everyone taking part in the project (Charter, section 6).
+
 * [LF Projects Antitrust Policy](https://lfprojects.org/policies/antitrust-policy/)
 * [LF Projects Trademark Policy](https://lfprojects.org/policies/trademark-policy/)
 * [LF Projects Code of Conduct](https://lfprojects.org/policies/code-of-conduct/)
@@ -14,13 +26,13 @@ The Accord Project is the world's first and leading organization for the develop
 
 ### Engagement
 
-* Technical Steering Committee
+* [Technical Steering Committee](https://github.com/accordproject/technical-steering-committee): members, meeting notes, elections and the [register of maintainers](https://github.com/accordproject/technical-steering-committee/blob/main/maintainers.yaml)
 * [Technology Working Group](https://www.accordproject.org/working-groups/technology/)
 * [Events Calendar](https://calendar.google.com/calendar/u/1?cid=YWNjb3JkcHJvamVjdC5vcmdfZ2t0aWpkcG5zdGFsdGF0cWN2NmJjdnI1NG9AZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 ### Contribution
 
-New members may join the Accord Project as an indidual or as a corporate sponsor.
+New members may join the Accord Project as an individual or as a corporate sponsor.
 
 Follow the process on the Accord Project website:
 https://accordproject.org/contribute 
@@ -31,7 +43,7 @@ Members may propose new working groups, projects, specifications using the Accor
 
 ### Brand Assets
 
-Official versions of the Accord Project logomarks are available in [blue](https://github.com/accordproject/docs/blob/master/logomark_blue.png), [black](https://github.com/accordproject/docs/blob/master/logomark_black.png), and [white](https://github.com/accordproject/docs/blob/master/logomark_white.png). The official logo with text is available [here](https://github.com/accordproject/docs/blob/master/textmark_black.png). The Pantone swatches are available [here](https://github.com/accordproject/docs/blob/master/colorguide.png) for reference. 
+Official versions of the Accord Project logomarks are available in [blue](logomark_blue.png), [black](logomark_black.png), and [white](logomark_white.png). The official logo with text is available [here](textmark_black.png). The Pantone swatches are available [here](colorguide.png) for reference. 
 
 Use of the brand assets is encouraged to demonstrate compatibility with the Accord Project Specification and/or the use of the reference implementations. 
 
@@ -43,6 +55,13 @@ The following are public channels - open to everyone - through which to engage w
 * News/Blog: https://accordproject.org/news
 * Discussion: [Discord](https://discord.gg/Zm99SKhhtA)
 
-© 2017-2022 Accord Project. All rights reserved. 
+### Archive
+
+These documents are kept for the record and are no longer maintained:
+
+* [Working Groups](Working%20Groups/): notes of the Marketing Working Group, 2020
+* [Friends of Accord Project](friendsOfAccordProject.md)
+
+© 2017-2026 Accord Project. All rights reserved. 
 
 [linuxfound]: https://www.linuxfoundation.org
